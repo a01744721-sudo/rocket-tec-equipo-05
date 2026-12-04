@@ -3,46 +3,359 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Equipo 05 | Rocket Tec Sinaloa 2026</title>
+  <meta name="description" content="Portafolio de TEC NOVA, Equipo 05 de Rocket Tec Sinaloa 2026.">
+  <title>TEC NOVA | Rocket Tec Sinaloa 2026</title>
+
   <style>
+    :root {
+      color-scheme: dark;
+      --fondo: #081629;
+      --panel: #10233d;
+      --borde: #314863;
+      --texto: #f6f8ff;
+      --suave: #b9c9dd;
+      --dorado: #f4c85d;
+      --ancho: 70rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
+      background: var(--fondo);
+      color: var(--texto);
       font-family: system-ui, sans-serif;
-      background: #0b1426;
-      color: #f5f7ff;
+      line-height: 1.65;
     }
 
-    main {
-      max-width: 65rem;
-      margin: auto;
-      padding: clamp(4rem, 12vw, 9rem) 1.5rem;
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: var(--dorado); }
+    a:focus-visible { outline: 3px solid var(--dorado); outline-offset: 4px; }
+
+    .contenedor {
+      width: min(var(--ancho), calc(100% - 2.5rem));
+      margin-inline: auto;
     }
+
+    .barra { border-bottom: 1px solid var(--borde); }
+
+    .barra .contenedor, nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .75rem 1.4rem;
+    }
+
+    .barra .contenedor {
+      justify-content: space-between;
+      padding-block: 1rem;
+    }
+
+    .marca {
+      color: var(--dorado);
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-decoration: none;
+    }
+
+    nav a { color: var(--texto); text-decoration: none; }
+    nav a:hover { color: var(--dorado); text-decoration: underline; }
+
+    .portada {
+      background: radial-gradient(ellipse at 85% 20%, #1a385d, transparent 55%);
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .portada .contenedor {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 2rem;
+      padding-block: clamp(4rem, 12vw, 9rem);
+    }
+
+    .logo { width: min(25vw, 17rem); }
 
     .evento {
-      color: #93eddb;
+      color: var(--dorado);
+      font-weight: 750;
+      letter-spacing: .08em;
+    }
+
+    h1, h2, h3 { line-height: 1.15; }
+
+    h1 {
+      margin: .2em 0;
+      font-size: clamp(3.4rem, 11vw, 7.5rem);
+      letter-spacing: -.06em;
+    }
+
+    h2 { margin: 0 0 1rem; font-size: clamp(1.9rem, 4vw, 3rem); }
+    h3 { margin: 0 0 .8rem; }
+
+    .eslogan {
+      margin: 0;
+      color: var(--dorado);
+      font-size: clamp(1.5rem, 4vw, 2.75rem);
       font-weight: 700;
     }
 
-    h1 {
-      margin: 0.25em 0;
-      font-size: clamp(3rem, 9vw, 7rem);
-      line-height: 1;
+    p { max-width: 64ch; }
+    .suave { color: var(--suave); }
+
+    .boton {
+      display: inline-block;
+      margin-top: .8rem;
+      padding: .75rem 1.15rem;
+      border-radius: .5rem;
+      background: var(--dorado);
+      color: #081629;
+      font-weight: 750;
+      text-decoration: none;
     }
 
-    p {
-      max-width: 36rem;
-      line-height: 1.6;
+    main section {
+      padding-block: clamp(2.5rem, 6vw, 4.5rem);
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .tarjetas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+      gap: 1rem;
+      margin-block: 1.25rem;
+    }
+
+    .tarjeta {
+      padding: 1.25rem;
+      border: 1px solid var(--borde);
+      border-radius: .75rem;
+      background: var(--panel);
+    }
+
+    .tarjeta p:last-child { margin-bottom: 0; }
+    .ruta { padding-left: 1.5rem; }
+    .ruta li { padding: .35rem .25rem; }
+    .ruta li::marker { color: var(--dorado); font-weight: 700; }
+    .pendiente { color: var(--suave); }
+
+    footer { padding-block: 2rem; color: var(--suave); }
+
+    @media (max-width: 40rem) {
+      .portada .contenedor { grid-template-columns: 1fr; }
+      .logo { width: 9rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
+
 <body>
-  <main>
-    <header>
-      <p class="evento">Rocket Tec Sinaloa 2026</p>
-      <h1>Equipo 05</h1>
-      <p>Del modelo al vuelo</p>
-      <p>Tecnológico de Monterrey · Campus Sinaloa · Grupo 501</p>
-    </header>
+  <header class="barra">
+    <div class="contenedor">
+      <a class="marca" href="#inicio">TEC NOVA</a>
+      <nav aria-label="Menú principal">
+        <a href="#mision">Misión</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#ingenieria">Ingeniería</a>
+        <a href="#vuelo">Vuelo</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#documentacion">Documentación</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="portada" id="inicio">
+    <div class="contenedor">
+      <div>
+        <p class="evento">Rocket Tec Sinaloa 2026</p>
+        <h1>TEC NOVA</h1>
+        <p class="eslogan">Ideas que despegan.</p>
+        <p class="suave">
+          Tecnológico de Monterrey · Campus Sinaloa<br>
+          Grupo 501 · Equipo 05
+        </p>
+        <a class="boton" href="#mision">Conoce el proyecto</a>
+      </div>
+
+      <!-- El emblema se muestra al subir logo-tecnova.png junto a index.html. -->
+      <div>
+        <img class="logo" src="logo-tecnova.png" alt="Emblema de TEC NOVA"
+             hidden onload="this.hidden = false">
+      </div>
+    </div>
+  </div>
+
+  <main class="contenedor">
+    <section id="mision">
+      <h2>Nuestra misión</h2>
+      <p>
+        El reto de Rocket Tec Sinaloa fue predecir qué altura alcanzaría
+        nuestro prototipo y evaluar esa predicción con los datos del vuelo.
+        Estimar el apogeo antes del lanzamiento nos dio un punto de
+        comparación para interpretar lo observado.
+      </p>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Física</h3>
+          <p>Identificar las fuerzas que influyen en el movimiento.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Matemáticas</h3>
+          <p>Representar el movimiento con un modelo.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Computación</h3>
+          <p>Simular el vuelo y comparar las predicciones con el experimento.</p>
+        </article>
+      </div>
+
+      <p class="suave">
+        Reconocemos la participación de Optimen y del Clúster Aeroespacial
+        del Bajío como socios formadores.
+      </p>
+    </section>
+
+    <section id="equipo">
+      <h2>Conoce al equipo</h2>
+      <p>Somos TEC NOVA, Equipo 05 del Campus Sinaloa.</p>
+      <p class="pendiente">
+        Pendiente de agregar la foto grupal, las fotos individuales
+        autorizadas, las contribuciones de los integrantes y cómo
+        organizamos el trabajo colaborativo.
+      </p>
+    </section>
+
+    <section id="ingenieria">
+      <h2>Nuestra ruta de ingeniería</h2>
+      <ol class="ruta">
+        <li>Formación del equipo e identidad visual.</li>
+        <li>Diseño empírico del paracaídas.</li>
+        <li>Modelación física del descenso.</li>
+        <li>Simulaciones aerodinámicas.</li>
+        <li>Caracterización experimental del motor.</li>
+        <li>Diseño y manufactura del prototipo.</li>
+        <li>Simulación y predicción del vuelo.</li>
+        <li>Lanzamiento y validación experimental.</li>
+      </ol>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Diseño y manufactura</h3>
+          <p class="pendiente">
+            Pendiente de agregar el diseño en RPL, las imágenes de
+            SolidWorks, los componentes, los materiales utilizados
+            incluido el PLA Aero y las fotos de impresión, ensamble
+            y prototipo terminado.
+          </p>
+        </article>
+        <article class="tarjeta">
+          <h3>Experimentación y simulación</h3>
+          <p class="pendiente">
+            Pendiente de agregar las pruebas del paracaídas y del motor,
+            la curva empuje–tiempo y las evidencias de Flow Simulation,
+            MATLAB y RPL, con la función de cada herramienta.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="vuelo">
+      <h2>La física del vuelo</h2>
+      <p>
+        Entre las fuerzas que intervienen están el empuje, el peso y
+        el arrastre del aire. El apogeo es el punto de mayor altura
+        y MaxQ es el instante de máxima presión dinámica.
+      </p>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Despegue a MaxQ</h3>
+          <p>El prototipo asciende hasta el instante de máxima presión dinámica.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>MaxQ a apogeo</h3>
+          <p>El prototipo continúa ascendiendo hasta alcanzar su altura máxima.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Apogeo a separación</h3>
+          <p>El prototipo empieza a descender. Esta fase termina si se produce la separación prevista.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Recuperación</h3>
+          <p>Se documenta el descenso, el aterrizaje y la recuperación del prototipo según lo observado.</p>
+        </article>
+      </div>
+
+      <p class="pendiente">
+        Pendiente de agregar las gráficas propias de fuerzas F(t),
+        aceleración a(t), velocidad v(t) y posición s(t), e indicar
+        qué fases se observaron en el vuelo real.
+      </p>
+
+      <h3>Campaña de lanzamiento</h3>
+      <p class="pendiente">
+        Pendiente de registrar las misiones, la ventana GAMMA y el estado
+        final de la misión y del prototipo. Aquí van las fotos del
+        lanzamiento, las fotos oficiales antes y después de la
+        recuperación, el video del despegue en cámara lenta y el del vuelo
+        completo a velocidad normal.
+      </p>
+    </section>
+
+    <section id="resultados">
+      <h2>Resultados y capacidad predictiva</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Apogeo predicho en MATLAB</h3>
+          <p class="pendiente">Pendiente de incorporar el dato en metros.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Apogeo predicho en RPL</h3>
+          <p class="pendiente">Pendiente de incorporar el dato en metros.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Apogeo medido con el altímetro</h3>
+          <p class="pendiente">Pendiente de confirmar el registro experimental.</p>
+        </article>
+      </div>
+
+      <p class="pendiente">
+        Pendiente de agregar la comparación visual, los errores
+        porcentuales cuando exista una medición válida distinta de cero,
+        el comportamiento observado y la explicación de las discrepancias.
+      </p>
+
+      <h3>Aprendizajes y conclusiones</h3>
+      <p class="pendiente">
+        Pendiente de agregar la reflexión del equipo sobre el paso de
+        las pruebas a la predicción, las dificultades, lo aprendido
+        en cada disciplina y las mejoras para una siguiente versión.
+      </p>
+    </section>
+
+    <section id="documentacion">
+      <h2>Documentación del proyecto</h2>
+      <p class="pendiente">
+        Pendiente de agregar el resumen IMRaD, el enlace al PDF autorizado,
+        la galería, los créditos y los enlaces oficiales a Rocket Physics
+        Lab Sinaloa y Rocket Tec Sinaloa 2026.
+      </p>
+      <p>
+        Referencia sobre las fuerzas del vuelo.
+        <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-rocket-forces/">
+          NASA Glenn Research Center
+        </a>
+      </p>
+    </section>
   </main>
+
+  <footer class="contenedor">
+    TEC NOVA · Equipo 05 · Tecnológico de Monterrey, Campus Sinaloa
+  </footer>
 </body>
 </html>
