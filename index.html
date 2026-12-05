@@ -261,6 +261,101 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
     }
+    .cielo {
+  position: relative;
+  isolation: isolate;
+}
+
+.cohetes-fondo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cohete-fondo {
+  position: absolute;
+  top: 100%;
+  left: var(--salida);
+  width: 1.6rem;
+  height: 4rem;
+  opacity: 0;
+  animation: cohete-en-vuelo var(--duracion) linear var(--espera) infinite;
+}
+
+.cohete-fondo::before,
+.cohete-fondo::after {
+  content: "";
+  position: absolute;
+}
+
+.cohete-fondo::before {
+  inset: 0 0 35%;
+  background: linear-gradient(90deg, #78a1cf, #f5f8ff 52%, #9abbdf);
+  clip-path: polygon(
+    50% 0, 72% 23%, 76% 61%, 100% 90%, 70% 84%, 68% 100%,
+    32% 100%, 30% 84%, 0 90%, 24% 61%, 28% 23%
+  );
+}
+
+.cohete-fondo::after {
+  inset: 64% 37% 0;
+  border-radius: 0 0 90% 90%;
+  background: linear-gradient(#fff3b2, #f3b74a, transparent);
+  filter: drop-shadow(0 0 .25rem #f3b74a);
+}
+
+.cohete-fondo:nth-child(1) {
+  --salida: 12%;
+  --duracion: 13s;
+  --espera: -3s;
+}
+
+.cohete-fondo:nth-child(2) {
+  --salida: 46%;
+  --duracion: 17s;
+  --espera: -11s;
+}
+
+.cohete-fondo:nth-child(3) {
+  --salida: 71%;
+  --duracion: 15s;
+  --espera: -7s;
+}
+
+@keyframes cohete-en-vuelo {
+  0% {
+    transform: translate(-5vw, 3rem) rotate(35deg);
+    opacity: 0;
+  }
+  17%, 75% {
+    opacity: .31;
+  }
+  100% {
+    transform: translate(40vw, -60rem) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+.control-vuelo {
+  margin-top: .7rem;
+  color: var(--suave);
+  font-size: .88rem;
+}
+
+.control-vuelo input {
+  accent-color: var(--dorado);
+}
+
+.cielo:has(#pausar-cohetes:checked) .cohete-fondo {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cohetes-fondo, .control-vuelo { display: none; }
+  .cohete-fondo { animation: none; }
+}
   </style>
 </head>
 
@@ -284,6 +379,11 @@
   </header>
 
   <div class="cielo" id="inicio">
+    <div class="cohetes-fondo" aria-hidden="true">
+  <span class="cohete-fondo"></span>
+  <span class="cohete-fondo"></span>
+  <span class="cohete-fondo"></span>
+</div>
     <div class="contenedor portada">
       <div>
         <p class="evento">Rocket Tec Sinaloa 2026 · Equipo 05</p>
@@ -297,6 +397,12 @@
           Grupo 501 · Equipo 05
         </p>
         <a class="boton" href="#mision">Conoce el proyecto</a>
+        <div class="control-vuelo">
+  <label>
+    <input type="checkbox" id="pausar-cohetes">
+    Pausar animación
+  </label>
+</div>
       </div>
 
       <div class="emblema">
