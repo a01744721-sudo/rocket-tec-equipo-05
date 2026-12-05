@@ -598,7 +598,7 @@
     .bitacora #diseno-star {
       display: grid;
       grid-template-areas: "titulo foto" "texto foto" "galeria foto" "pendiente foto";
-      grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
       gap: .7rem clamp(.9rem, 3vw, 2rem);
       align-content: start;
       background: #10223c;
@@ -606,7 +606,13 @@
     #diseno-star > h3 { grid-area: titulo; margin-bottom: 0; }
     #diseno-star > p:not(.pendiente) { grid-area: texto; margin: 0; }
     #diseno-star > .galeria { grid-area: galeria; margin-block: .8rem; }
-    #diseno-star > .prototipo-terminado { grid-area: foto; width: 100%; margin: 0; align-self: start; }
+    #diseno-star > .prototipo-terminado {
+      grid-area: foto;
+      width: min(100%, 18rem);
+      margin: 0;
+      justify-self: center;
+      align-self: start;
+    }
     #diseno-star > .pendiente { grid-area: pendiente; }
 
     .bitacora main > #vuelo {
@@ -700,7 +706,7 @@
     @media (max-width: 52rem) {
       .bloque-mision, .presentacion-tripulacion { grid-template-columns: 1fr; }
       .bitacora #diseno-star {
-        grid-template-areas: "titulo" "texto" "foto" "galeria" "pendiente";
+        grid-template-areas: "titulo" "texto" "galeria" "foto" "pendiente";
         grid-template-columns: 1fr;
       }
       .bitacora #vuelo .fases { grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -2200,5 +2206,5 @@ body > .barra {
     })();
   </script>
 </body>
-</html>
 
+  
