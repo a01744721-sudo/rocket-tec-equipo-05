@@ -1127,6 +1127,16 @@
       .progreso-mision, .vuelo-selector { display: none; }
       .bitacora #vuelo .fase[hidden] { display: block; }
     }
+    .bloque-mision > .mision-disciplinas {
+  grid-template-columns: minmax(0, 1fr);
+  gap: .9rem;
+}
+
+.bitacora .mision-disciplinas .tarjeta {
+  grid-template-columns: minmax(0, 1fr);
+  gap: .35rem;
+  align-items: start;
+}
   </style>
   <style id="diseno-tec-nova">
 :root {
