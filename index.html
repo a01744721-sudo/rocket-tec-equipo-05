@@ -1560,6 +1560,31 @@ body > .barra {
 .alternar-ruta:hover { border-color: var(--dorado); }
 .bitacora .ruta details:target summary { color: var(--dorado); }
 .bitacora .ruta details { scroll-margin-top: 1rem; }
+  .bitacora #diseno-star {
+  grid-template-areas:
+    "titulo"
+    "texto"
+    "galeria"
+    "foto"
+    "pendiente";
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.bitacora #diseno-star > .galeria {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bitacora #diseno-star > .prototipo-terminado {
+  width: min(100%, 16rem);
+  justify-self: center;
+  margin: .75rem 0;
+}
+
+@media (max-width: 40rem) {
+  .bitacora #diseno-star > .galeria {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
   </style>
 </head>
 <body>
