@@ -1586,6 +1586,33 @@ body > .barra {
   }
 }
   </style>
+   <style>
+  #pruebas-star figure:has(video) {
+    width: min(100%, 24rem);
+    margin: 1rem auto;
+    background: transparent;
+  }
+
+  .bitacora #diseno-star figure:is(
+    .prototipo-terminado,
+    :has(img[src$="star-ensamblado.webp"])
+  ) {
+    width: min(100%, 14rem);
+    margin: .75rem auto;
+    background: transparent;
+  }
+
+  .bitacora #diseno-star img:is(
+    [src$="star-ensamblado.webp"],
+    [src$="star-terminado.webp"]
+  ) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    background: #09182d;
+  }
+</style>
 </head>
 <body>
   <div class="progreso-mision" aria-hidden="true"></div>
