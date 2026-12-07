@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viexwport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portafolio de TEC NOVA, Equipo 05 de Rocket Tec Sinaloa 2026.">
   <title>TEC NOVA | Rocket Tec Sinaloa 2026</title>
   <style>
@@ -1710,7 +1710,7 @@ body > .barra {
       <p>
         El diseño de los componentes sirvió de base para fabricar y ensamblar Star.
         Las simulaciones permitieron estimar su altura máxima, mientras que las
-        pruebas aportaron observaciones sobre el descenso. El equipo reunió las evidencias del proyecto y comparó las alturas predichas con los 43 m reportados por el profesor después del vuelo de Star.
+        pruebas aportaron observaciones sobre el descenso. El equipo reunió las evidencias del proyecto y comparó las alturas predichas con los 43 m reportados por el profesor después del vuelo de Star.</p>
       <figure class="marco">
         <img src="equipo-tecnova.png" alt="Fotografía grupal del Equipo 05 de TEC NOVA" loading="lazy">
         <figcaption>TEC NOVA · Equipo 05 · Campus Sinaloa</figcaption>
@@ -1887,7 +1887,7 @@ body > .barra {
             <img src="star-terminado.png" alt="Prototipo Star terminado en el campo" loading="lazy">
             <figcaption>Star · Prototipo terminado del Equipo 05 de TEC NOVA</figcaption>
           </figure>
-          <p class="pendiente">La galería muestra el diseño en RPL, las piezas impresas y el ensamble parcial de Star. Queda pendiente agregar fotos tomadas durante la impresión 3D y el montaje.</p>
+          <p class="pendiente">La galería documenta el diseño en RPL, las piezas impresas, un ensamble parcial y el prototipo ensamblado. El equipo no conserva fotografías tomadas durante la impresión 3D.</p>
         </article>
         <article class="tarjeta" id="pruebas-star">
           <h3>Experimentación y simulación</h3>
@@ -1911,10 +1911,9 @@ body > .barra {
   <video controls playsinline preload="metadata"
          aria-label="Prueba del paracaídas de Star"
          style="display: block; width: 100%; max-height: 26rem;">
-       <source src="./star-prueba-paracaidas(1).mp4" type="video/mp4">
+       <source src="./star-prueba-paracaidas%20%281%29.mp4" type="video/mp4">
   </video>
   <figcaption>Prueba de descenso con paracaídas. El descenso se observa a distancia desde el campo.</figcaption>
-  <figcaption>Prueba del paracaídas de Star · TEC NOVA</figcaption>
 </figure>
           <figure class="marco" style="width: 100%; max-width: 42rem; margin: 1.5rem auto;">
   <img src="./star-flow-simulation.jpeg"
@@ -1970,6 +1969,7 @@ body > .barra {
         <article class="tarjeta fase"><h3>Apogeo a separación</h3><p>El prototipo empieza a descender. Esta fase termina si se produce la separación prevista.</p></article>
         <article class="tarjeta fase"><h3>Recuperación</h3><p>Se documenta el descenso, el aterrizaje y la recuperación del prototipo según lo observado.</p></article>
       </div>
+      <p><strong>Fases en el vuelo real.</strong> El despegue y el ascenso inicial se ven en el video. La toma a velocidad normal permite seguir parte del descenso, y la bitácora documenta que el paracaídas se desplegó y que el equipo recuperó Star. Con los registros disponibles no se pudo identificar MaxQ, determinar el instante exacto del apogeo ni verificar por separado el evento de separación previsto en el modelo.</p>
       <h3>Gráficas de vuelo simuladas en RPL</h3>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px;">
@@ -2009,10 +2009,16 @@ body > .barra {
     <figcaption>Posición s(t) · Apogeo simulado de 52.7 m</figcaption>
   </figure>
 </div>
-      <p class="pendiente">Pendiente de agregar las gráficas propias de fuerzas F(t), aceleración a(t), velocidad v(t) y posición s(t), e indicar qué fases se observaron en el vuelo real.</p>
+      
       <article class="tarjeta bloque">
         <h3>Campaña de lanzamiento</h3>
-        <p><strong>Ventana GAMMA:</strong> GAMMA-501-05</p>
+        <h4>Lanzamientos de TEC NOVA</h4>
+        <ul>
+          <li><strong>ALFA-2 · 11 de noviembre de 2026.</strong> El prototipo despegó con una desviación lateral. El paracaídas no se desplegó y el equipo recuperó el prototipo completo.</li>
+          <li><strong>BETA-2 · 27 de noviembre de 2026.</strong> El prototipo despegó con una trayectoria principalmente vertical. El paracaídas se desplegó parcialmente y presentó quemaduras leves. El equipo recuperó el prototipo completo.</li>
+          <li><strong>GAMMA-501-05 · Lanzamiento final.</strong> Los videos, las fotos y el resultado de esta misión se presentan a continuación.</li>
+        </ul>
+        <p>Fuente de las pruebas ALFA-2 y BETA-2: bitácoras de lanzamiento del equipo.</p>
         <figure class="marco" style="max-width: 30rem; margin: 1rem auto;">
   <img src="star-antes-lanzamiento.webp"
        alt="Equipo TEC NOVA con Star en el campo antes del lanzamiento"
@@ -2024,15 +2030,15 @@ body > .barra {
          style="display: block; width: 100%; max-width: 320px; margin: auto;">
     <source src="./star-video-lanzamiento.mp4" type="video/mp4">
   </video>
-  <figcaption>Registro del lanzamiento a velocidad normal</figcaption>
+  <figcaption>Registro a velocidad normal del despegue y parte del descenso. El contacto con el suelo no se distingue con claridad.</figcaption>
 </figure>
         <figure class="marco" style="max-width: 24rem; margin: 1rem auto;">
   <video controls playsinline preload="metadata"
          aria-label="Despegue de Star en cámara lenta"
          style="display: block; width: 100%;">
-    <source src="star-despegue-lento.mp4" type="video/mp4">
+    <source src="star-despegue-lento1.mp4" type="video/mp4">
   </video>
-  <figcaption>Despegue de Star en cámara lenta · GAMMA-501-05</figcaption>
+  <figcaption>Despegue y primeros instantes del ascenso en cámara lenta · GAMMA-501-05</figcaption>
 </figure>
         <figure class="marco" style="max-width: 30rem; margin: 1rem auto;">
   <img src="star-despues-lanzamiento.webp"
@@ -2042,7 +2048,7 @@ body > .barra {
 </figure>
 <p><strong>Resultado de la misión.</strong> Durante el despegue de Star, el equipo observó que el prototipo se desvió hacia la derecha con respecto a la trayectoria prevista. El paracaídas se desplegó correctamente durante el vuelo, aunque el papel alojado en el cohete no se expulsó por completo. Después del aterrizaje, el equipo recuperó el prototipo entero y documentó su estado en la fotografía grupal posterior al lanzamiento.</p>
 
-<p><strong>Análisis de las observaciones.</strong> En la bitácora, el equipo registró la alineación y la sujeción de la guía de lanzamiento como posibles factores asociados con el desvío inicial. También señaló que la compactación del papel junto al paracaídas pudo haber contribuido a que parte del material permaneciera dentro del prototipo. Estas explicaciones se basan en lo observado durante el lanzamiento y la recuperación.</p>
+<p><strong>Análisis de las observaciones.</strong> En la bitácora, el equipo registró la alineación y la sujeción de la guía de lanzamiento como posibles factores asociados con el desvío inicial. También señaló que la compactación del papel junto al paracaídas pudo haber contribuido a que parte del material permaneciera dentro del prototipo. La bitácora recoge estas posibilidades a partir de lo observado durante el lanzamiento y la recuperación.</p>
       </article>
     </section>
 
@@ -2081,7 +2087,7 @@ body > .barra {
           <p>El profesor informó este valor al equipo después del vuelo. El equipo no dispone del registro original del altímetro.</p>
         </article>
       </div>
-      <p><strong>Comportamiento observado.</strong> Star se desvió hacia la derecha durante el despegue. El paracaídas se desplegó y el equipo recuperó el prototipo entero. La desviación inicial es una diferencia observable respecto del ascenso vertical representado en la simulación.</p>
+      <p><strong>Comportamiento observado.</strong> Star se desvió hacia la derecha durante el despegue. El paracaídas se desplegó y el equipo recuperó el prototipo entero. La desviación inicial difiere del ascenso vertical representado en la simulación. La alineación y la sujeción de la guía se plantearon como posibles factores del desvío. Los registros disponibles no permiten atribuir a una causa específica las diferencias entre las predicciones y los 43 m reportados.</p>
       <h3>Comparación del apogeo de Star</h3>
 <p>Las tres barras usan la misma escala, de 0 a 60 m</p>
       <p>
@@ -2089,7 +2095,7 @@ body > .barra {
   <meter min="0" max="60" value="44.8"
          aria-label="Apogeo predicho en MATLAB: 44.8 metros"
          style="width: 100%; max-width: 320px;">
-    47.8 m
+    44.8 m
   </meter>
 </p>
 
@@ -2103,16 +2109,16 @@ body > .barra {
 <p>
   <strong>Profesor · Apogeo reportado:</strong> 43 m<br>
   <meter min="0" max="60" value="43"
-         aria-label="Apogeo medido con el altímetro"
+         aria-label="Apogeo reportado por el profesor: 43 metros"
          style="width: min(100%, 20rem);">43 m</meter>
 </p>
      <p>Tomando como referencia los <strong>43 m reportados por el profesor</strong>, la predicción de MATLAB (44.8 m) fue <strong>4.2 % mayor</strong> y la de RPL (52.7 m) fue <strong>22.6 % mayor</strong>.</p>
      
       <article class="tarjeta bloque">
         <h3>Aprendizajes y conclusiones</h3>
-        <p><strong>De las pruebas a la predicción.</strong> Durante el reto aprendimos a usar las pruebas y las simulaciones para responder preguntas distintas. La simulación nos permitió estimar la altura máxima antes del lanzamiento. Después, el altímetro registró 43 m reportados por el profesor y nos dio una referencia para evaluar qué tan cerca estuvieron nuestras predicciones.</p>
+        <p><strong>De las pruebas a la predicción.</strong> Durante el reto aprendimos a usar las pruebas y las simulaciones para responder preguntas distintas. La simulación nos permitió estimar la altura máxima antes del lanzamiento. Después del vuelo, usamos los 43 m reportados por el profesor para evaluar qué tan cerca estuvieron nuestras predicciones.</p>
 
-<p><strong>Aprendizajes del equipo.</strong> La física nos ayudó a interpretar el vuelo a partir del empuje, el peso y la resistencia del aire. Las matemáticas nos permitieron relacionar la posición, la velocidad y la aceleración. Con MATLAB y RPL pudimos visualizar esas variables y comparar las predicciones con la medición del altímetro reportada por el profesor.</p>
+<p><strong>Aprendizajes del equipo.</strong> La física nos ayudó a interpretar el vuelo a partir del empuje, el peso y la resistencia del aire. Las matemáticas nos permitieron relacionar la posición, la velocidad y la aceleración. Con MATLAB y RPL pudimos visualizar esas variables y comparar las predicciones con los 43 m reportados por el profesor.</p>
 
 <p><strong>Dificultades y mejoras.</strong> Una dificultad fue interpretar la diferencia entre el ascenso vertical de la simulación y la desviación hacia la derecha que observamos durante el despegue. La bitácora también registró que el paracaídas se abrió y que el prototipo se recuperó entero. Para futuros análisis, conservaríamos juntos el registro del altímetro, los videos y la versión de cada simulación. Así podríamos respaldar mejor nuestras conclusiones y distinguir lo que medimos de lo que estimamos.</p>
       </article>
@@ -2127,7 +2133,7 @@ body > .barra {
       <p><strong>Créditos.</strong> Los resultados de simulación de Star se obtuvieron con Rocket Physics Lab Sinaloa y MATLAB. La referencia de NASA Glenn complementa la explicación de las fuerzas que actúan durante el vuelo.</p>
 
 <p><strong>Agradecimientos.</strong> El equipo TEC NOVA agradece al Tecnológico de Monterrey, Campus Sinaloa, por el acompañamiento durante el reto, y a Optimen y al Clúster Aeroespacial del Bajío por su participación como socios formadores.</p>
-      <p class="pendiente">Pendiente de agregar el resumen IMRaD, el enlace al PDF autorizado, la galería, los créditos y los enlaces oficiales a Rocket Physics Lab Sinaloa y Rocket Tec Sinaloa 2026.</p>
+      <p class="pendiente">El resumen y el PDF autorizado del reporte IMRaD están pendientes de publicación.</p>
       <p><a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-rocket-forces/">NASA Glenn · Fuerzas durante el vuelo</a></p>
       <h3>Galería del proyecto</h3>
 
