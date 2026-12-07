@@ -1912,6 +1912,36 @@ body > .barra {
   <figcaption>Prueba del paracaídas de Star · TEC NOVA</figcaption>
 </figure>
           <p><strong>Análisis en RPL.</strong> El equipo utilizó Rocket Physics Lab Sinaloa para estimar la altura máxima de Star y estudiar cómo cambiaban la fuerza, la aceleración, la velocidad y la posición durante el vuelo simulado. El apogeo predicho fue de <strong>52.7 m</strong>. <a href="#vuelo">Ver las gráficas de la simulación</a>.</p>
+          <h4>Gráficas del modelo de MATLAB</h4>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px;">
+  <figure style="margin: 0;">
+    <a href="./star-matlab-vuelo.png">
+      <img src="./star-matlab-vuelo.png"
+           alt="Posición, velocidad y aceleración durante el vuelo simulado de Star"
+           loading="lazy" style="display: block; width: 100%; height: auto;">
+    </a>
+    <figcaption>Vuelo completo · Modelo RK4</figcaption>
+  </figure>
+
+  <figure style="margin: 0;">
+    <a href="./star-matlab-ascenso.png">
+      <img src="./star-matlab-ascenso.png"
+           alt="Posición, velocidad y aceleración en los primeros seis segundos de la simulación"
+           loading="lazy" style="display: block; width: 100%; height: auto;">
+    </a>
+    <figcaption>Detalle de los primeros 6 segundos</figcaption>
+  </figure>
+
+  <figure style="margin: 0;">
+    <a href="./star-matlab-convergencia.png">
+      <img src="./star-matlab-convergencia.png"
+           alt="Comparación del error numérico en el apogeo con Euler y RK4 para distintos pasos de tiempo"
+           loading="lazy" style="display: block; width: 100%; height: auto;">
+    </a>
+    <figcaption>Comparación numérica · Euler y RK4</figcaption>
+  </figure>
+</div>
           <p class="pendiente">Se presenta el video de la prueba estática del motor y la gráfica de empuje–tiempo del Registro 2. Quedan pendientes las evidencias de las pruebas del paracaídas, SolidWorks Flow Simulation, MATLAB ..</p>
         </article>
       </div>
