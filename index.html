@@ -1,5 +1,482 @@
+Encontré seis frases que necesitan el cambio. Usa las frases de búsqueda en index.html, porque los números de línea pueden moverse al editar.
+Parte	Busca	Reemplaza el texto por
+Tripulación	El equipo reunió las evidencias	El equipo reunió las evidencias del proyecto y comparó las alturas predichas con los 43 m reportados por el profesor después del vuelo de Star.
+Perfil de análisis	Comparó las alturas predichas	Comparó las alturas predichas con los 43 m reportados por el profesor e interpretó las diferencias.
+Resultados · MATLAB	La predicción de MATLAB fue de	MATLAB predijo un apogeo de 44.8 m, 1.8 m por encima de los 43 m reportados por el profesor. La diferencia porcentual respecto a ese valor fue de 4.2 %.
+Resultados · RPL	La predicción de RPL fue de	RPL predijo un apogeo de 52.7 m, 9.7 m por encima de los 43 m reportados por el profesor. La diferencia porcentual respecto a ese valor fue de 22.6 %.
+Conclusiones · De las pruebas a la predicción	Después, el altímetro registró 43 m	Después del vuelo, usamos los 43 m reportados por el profesor como referencia para evaluar qué tan cerca estuvieron nuestras predicciones.
+Conclusiones · Aprendizajes del equipo	Con MATLAB y RPL pudimos visualizar	Con MATLAB y RPL pudimos visualizar esas variables y comparar las alturas predichas con los 43 m reportados por el profesor.
+En las conclusiones, cambia solo la oración indicada y deja el resto de cada párrafo. Guarda con Commit changes….
+Conservar el 4.2 % de MATLAB y el 22.6 % de RPL, indicando que se calcularon respecto al valor reportado de 43 m. Ambos porcentajes son correctos con esa referencia.
+En Resultados, debajo de las tres barras, reemplaza los dos párrafos que explican los porcentajes por este:
+<p>Respecto al apogeo de <strong>43 m reportado por el profesor</strong>, la predicción de MATLAB (44.8 m) fue <strong>4.2 % mayor</strong> y la predicción de RPL (52.7 m) fue <strong>22.6 % mayor</strong>. Ambos porcentajes se calcularon tomando como referencia el valor reportado.</p>
+donde?
+.
+En index.html, presiona ⌘ + F y busca 4.2. Eso te lleva al párrafo de MATLAB, justo debajo de las tres barras. En la línea siguiente está el párrafo de RPL, con 22.6.
 
+Selecciona desde el <p> que abre el párrafo de MATLAB hasta el </p> que cierra el de RPL. Reemplaza los dos párrafos con este bloque:
+<p>Tomando como referencia los <strong>43 m reportados por el profesor</strong>, la predicción de MATLAB (44.8 m) fue <strong>4.2 % mayor</strong> y la de RPL (52.7 m) fue <strong>22.6 % mayor</strong>.</p>
+Luego guarda con Commit changes….
+En Documentación, agregar un resumen breve del reporte aprobado. Debe cubrir el objetivo, el método, los resultados principales y la conclusión del equipo.
+Ha trabajado durante 16s
+Aún no pude verificar la versión aprobada del IMRaD. Con los datos que ya revisamos, puedes usar este borrador para la página y cotejarlo con el reporte antes de publicarlo como su resumen.
 
+En index.html, busca id="documentacion" y pega este bloque debajo del título «Documentación del proyecto», después de </h2>:
+<h3>Resumen del proyecto</h3>
+<p>El equipo TEC NOVA buscó predecir la altura máxima del cohete Star antes del lanzamiento y comparar las predicciones con el resultado del vuelo. Para ello, simuló la trayectoria en Rocket Physics Lab Sinaloa y aplicó el método Runge–Kutta de cuarto orden (RK4) en MATLAB. RPL predijo un apogeo de 52.7 m y MATLAB, de 44.8 m. La predicción de MATLAB fue la más cercana a los 43 m reportados por el profesor. El equipo no dispone del registro original del altímetro para verificar ese valor.</p>
+Cuando tengas el PDF aprobado o el resumen final de Overleaf, compártelo sin datos personales para confirmar que el método, los resultados y la conclusión coincidan con el reporte.
+pero eso se hace con el archivo que me falta no?
+Sí, con el reporte final IMRaD de Overleaf, que todavía falta. De ese archivo sacamos el resumen para la página y, cuando tengan el PDF autorizado para publicar, agregamos el botón «Consultar reporte». Puedes dejar este punto pendiente por ahora.
+- En Experimentación, revisar el archivo original. El reproductor de la página carga un clip de 11 segundos, pero Chrome sigue sin mostrar imagen.
+- [ ] Si el original sí tiene imagen, volver a exportarlo como MP4 con video H.264 y sustituir el archivo del reproductor.
+- [ ] Probar el video desde la página pública y agregar un pie corto que diga qué se probó y qué se observó, según la evidencia del equipo.
+
+Ha trabajado durante 1min 14s
+El clip de 11.4 segundos sí tiene imagen. El archivo publicado usa HEVC. Lo convertí a MP4 con video H.264 y verifiqué que se decodifica completo. star-prueba-paracaidas.mp4.
+1. Sube el MP4 a GitHub, en la misma carpeta que index.html.
+2. En index.html, busca star-prueba-paracaidas.mov. Cambia la línea <source> y el pie que está debajo de </video> para que queden así:
+    <source src="./star-prueba-paracaidas.mp4" type="video/mp4">
+  </video>
+  <figcaption>Prueba de descenso con paracaídas. El descenso se observa a distancia desde el campo.</figcaption>
+Conserva un solo </video> y guarda con Commit changes…. Queda pendiente comprobar el nuevo reproductor en Chrome desde la página pública de Experimentación cuando GitHub Pages publique el cambio.
+En Experimentación, agregar una captura o gráfica auténtica de SolidWorks Flow Simulation, con un pie que explique qué muestra. Las imágenes de las piezas en SolidWorks ya aparecen. El pendiente es la salida del análisis aerodinámico.
+Ha trabajado durante 14s
+Para completar ese punto, mándame una captura o un PNG del resultado de SolidWorks Flow Simulation de Star. Busqué entre los archivos compartidos y no encontré una salida identificable de ese análisis.
+
+Con una sola captura basta. Puede mostrar la velocidad del aire alrededor de Star, la presión sobre el cohete o las trayectorias del flujo. Si tu equipo tiene varias, elige una donde se vea el cohete y la escala de colores con sus unidades.
+
+Cuando me la mandes, te doy el bloque HTML y un pie que describa lo que realmente se ve. Si el equipo aún no ha corrido el análisis, este punto queda pendiente.
+es esto?
+Sí, la primera imagen sirve para el apartado de SolidWorks Flow Simulation. Muestra un mapa de velocidad del aire en m/s y las trayectorias del flujo alrededor de la pieza analizada. Detrás de la pieza se ve una zona donde el aire simulado se mueve más despacio que en el flujo exterior.
+
+Descarga la imagen original de WhatsApp para que se vea completa la escala, guárdala como star-flow-simulation.webp si está en formato WebP y súbela junto a index.html. En Experimentación y simulación, pega este bloque después del párrafo «Análisis en RPL»:
+<figure>
+  <img src="./star-flow-simulation.webp"
+       alt="Mapa de velocidad y trayectorias del aire alrededor de la pieza analizada"
+       loading="lazy"
+       style="width: 100%; max-width: 700px; height: auto;">
+  <figcaption>SolidWorks Flow Simulation. El mapa muestra la velocidad del aire en m/s y sus trayectorias alrededor de la pieza analizada. Detrás de la pieza se observa una zona de menor velocidad.</figcaption>
+</figure>
+Si la imagen original es .png o .jpg, conserva su extensión y usa el mismo nombre en src.
+esta?
+Sí, esa es la captura que debes usar. Se reconoce por la escala «Velocity [m/s]» y las líneas del flujo alrededor de la pieza.
+
+En WhatsApp, haz clic en Descargar (la flecha de arriba a la derecha) para guardar la imagen original. Así podrás subirla a «Experimentación y simulación» con la escala visible y sin la interfaz de WhatsApp.
+donde?
+Pega el bloque de SolidWorks Flow Simulation entre las líneas 1913 y 1914 de tu captura. Va después del párrafo «Análisis en RPL» y antes de «Gráficas del modelo de MATLAB».
+
+Haz clic justo antes de <h4> en la línea 1914, presiona Enter para abrir un espacio arriba y pega ahí el bloque que empieza con <figure>. Luego guarda con Commit changes….
+En la etapa 3 de la Ruta de ingeniería, añadir una breve explicación del modelo de descenso y enlazar la evidencia que usó el equipo. Actualmente, la etapa dirige a las fases del vuelo, pero el modelo de descenso queda sin explicar.
+Ha trabajado durante 19s
+En index.html, busca id="etapa-3". Justo debajo de «Modelación física del descenso», reemplaza el párrafo que empieza con «El descenso aparece en las fases de vuelo y recuperación» por este bloque. Deja el </details> debajo.
+<p>El modelo de descenso considera dos fuerzas principales: el peso, hacia abajo, y el arrastre del aire, que se opone al movimiento. Al abrirse el paracaídas, aumenta el arrastre. En la simulación de Star, la velocidad de descenso se aproxima a un valor constante cuando el arrastre casi equilibra el peso.</p>
+
+<p>
+  <a href="./star-rpl-velocidad.png">Ver la gráfica de velocidad simulada en RPL</a>
+  ·
+  <a href="#pruebas-star">Ver la prueba del paracaídas</a>
+</p>
+Comprobé que la gráfica de velocidad de RPL ya está publicada. El bloque la identifica como simulación y enlaza por separado la prueba del equipo.
+- En la etapa 2, conectar la prueba del paracaídas con lo que el equipo observó o decidió a partir de ella.
+
+En index.html, busca id="etapa-2". Debajo de «Diseño empírico del paracaídas», reemplaza el párrafo que empieza con «Esta etapa documenta las pruebas del paracaídas» por este. Conserva el </details> que sigue.
+<p>El equipo realizó una prueba en campo para observar el descenso con paracaídas. El video muestra el descenso a distancia. Esta observación se retomó en la etapa 3, donde el equipo modeló cómo el arrastre del aire influye en la velocidad de descenso. <a href="#pruebas-star">Ver el video de la prueba</a>.</p>
+Así queda conectada la observación de campo con la modelación del descenso. Si la bitácora registra que el equipo cambió algo del paracaídas a partir de la prueba, puedes agregar esa decisión al párrafo.
+en el lanzamiento de satr por que aparece 01,02,03
+Ha trabajado durante 15s
+Esos números representan la cuenta regresiva del despegue. En «Lanzamiento de Star», el 03, 02 y 01 son parte del diseño y aparecen fijos. Cuando presionas «Simular despegue», la cuenta sí avanza de 3 → 2 → 1 → ¡Despegue!.
+se sigue sin ver el video en camara lenta
+Ha trabajado durante 37s
+Encontré el problema: el reproductor todavía apunta a star-despegue-lento1.MOV, pero la versión .mp4 aún no está publicada. Verifiqué que el MP4 contiene el mismo clip y se decodifica completo.
+1. Descarga star-despegue-lento1.mp4 y súbelo a la misma carpeta que index.html.
+2. En index.html, busca star-despegue-lento1.MOV y reemplaza solo la línea <source> por esta:
+<source src="./star-despegue-lento1.mp4" type="video/mp4">
+3. Guarda con Commit changes…. Cuando GitHub Pages publique el cambio, recarga Campaña de lanzamiento para probarlo en Chrome.
+y tiene dos descripciones quitale 1
+Ha trabajado durante 12s
+El video en cámara lenta tiene un solo pie. Encontré el texto repetido justo debajo, en la foto después de la recuperación.
+
+En index.html, busca star-despues-lanzamiento.webp. Conserva el primer pie, el que está dentro del <figure> de la foto. Borra las dos copias que aparecen después, junto con sus </figure> sobrantes. En el código que revisé, son las líneas 2040 a 2043.
+
+La foto debe quedar con un solo pie, así:
+<figure class="marco" style="max-width: 30rem; margin: 1rem auto;">
+  <img src="star-despues-lanzamiento.webp"
+       alt="Equipo TEC NOVA con Star después de la recuperación"
+       loading="lazy">
+  <figcaption>TEC NOVA con Star después de la recuperación · GAMMA-501-05</figcaption>
+</figure>
+no entiendo solo dime que borrar de aqui
+Borra solo las líneas 2040, 2041, 2042 y 2043. Deja intactas la 2038 y la 2039.
+ahora esto no aparece
+Ha trabajado durante 27s
+El código ya está puesto. Lo que falta es subir la imagen a GitHub. La página busca star-flow-simulation.jpeg, pero ese archivo no está en el repositorio.
+
+Sube la imagen a la misma carpeta que index.html. Si es JPEG, guárdala como star-flow-simulation.jpeg y el código ya queda bien. Si es .png o .webp, conserva esa extensión y cambia solo el nombre de archivo en src para que coincida exactamente con el que subiste.
+
+Después pulsa Commit changes….
+pero acomodalo como los otros con el marco que este en medio y pie de foto
+En index.html, busca star-flow-simulation y reemplaza solo el bloque de esa imagen, desde <figure> hasta </figure>, por este. Usa el mismo marco que las demás imágenes, queda centrado y conserva el pie debajo.
+<figure class="marco" style="width: 100%; max-width: 42rem; margin: 1.5rem auto;">
+  <img src="./star-flow-simulation.jpeg"
+       alt="Mapa de velocidad y trayectorias del aire alrededor de la pieza analizada"
+       loading="lazy"
+       style="display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain;">
+  <figcaption style="padding: 0.75rem 1rem;">
+    SolidWorks Flow Simulation. La escala muestra la velocidad del aire en m/s.
+    Detrás de la pieza se observa una zona de menor velocidad.
+  </figcaption>
+</figure>
+Si el src que ya te funciona tiene otro nombre o extensión, déjalo tal cual. Guarda con Commit changes….
+esto quedo bien mal acomodado acomolado bien
+Ha trabajado durante 15s
+Los 43 m y la nota del profesor quedaron sueltos dentro de la cuadrícula. Por eso las barras y las conclusiones también se repartieron en columnas.
+
+En index.html, reemplaza solo las líneas 2078 y 2079, las que muestran 43 m y empiezan con El profesor informó este valor, por este bloque:
+<article class="tarjeta">
+  <h3>Apogeo reportado por el profesor</h3>
+  <p><strong>43 m</strong></p>
+  <p>El profesor informó este valor al equipo después del vuelo. El equipo no dispone del registro original del altímetro.</p>
+</article>
+</div>
+El </div> final debe quedar justo encima de «Comportamiento observado». Así quedan las tres tarjetas arriba, y la comparación y las conclusiones debajo. Guarda con Commit changes….
+a ver dame el codigo todo completo corriguiendo eso nomas para copiarlo y pegarlo en index
+Ha trabajado durante 28s
+Aquí tienes index-corregido.txt. Solo corregí el acomodo de Resultados: los 43 m y la nota del profesor quedan en la tercera tarjeta, con las barras y las conclusiones debajo.
+1. Abre el archivo descargado y copia todo con ⌘ + A y ⌘ + C.
+2. En GitHub, abre index.html en modo edición. Haz clic dentro del código, selecciona todo con ⌘ + A y pega con ⌘ + V.
+3. Guarda con Commit changes….
+index-corregido.txtDocumento
+ocupo hacer esto, si ocupas un archivo pidemelo, o algun dato, no inventes datos:
+5. Relacionar las cuatro fases del modelo con el vuelo real
+- [ ] En Física del vuelo, añadir una nota corta debajo de las cuatro fases. Indicar qué se observó, qué quedó sin confirmar y, si hay evidencia, qué no ocurrió.
+- [ ] Usar como respaldo el despegue visible, el descenso que se alcanza a seguir y la recuperación documentada. Para MaxQ, el instante exacto del apogeo y la separación, limitarse a lo que permitan comprobar los registros disponibles.
+- [ ] En Resultados, mantener como hipótesis los factores propuestos para el desvío. La página sí muestra cuánto se apartó cada predicción de los 43 m reportados. La evidencia disponible todavía no permite atribuir esa diferencia en metros a una causa específica.
+6. Cerrar los detalles de la campaña
+- [ ] Video a velocidad normal. Ya está publicado y funciona. Solo falta aclarar en el pie qué tramo se ve si el aterrizaje queda indistinguible. Si tienen otra toma donde se aprecia, pueden complementarlo con ella.
+- Video en cámara lenta. Ya está publicado. Revisar que el recorte se concentre en el despegue y los primeros instantes del ascenso.
+- Misiones. GAMMA-501-05 ya está identificada. Si fue la única participación, decirlo expresamente. Si hubo otras, enumerarlas con su evidencia.
+- Fotografía del lanzamiento. Las tomas publicadas documentan el antes y el después. Si tienen una foto auténtica del momento del despegue, agregarla al bloque de Campaña.
+7. Revisar las dos fotografías oficiales
+- Foto previa. Las seis batas y los seis cascos se distinguen. Revisar el original para confirmar los gafetes y lentes de seguridad de los seis integrantes y comprobar si se ve Star completo.
+- Foto posterior. Se distinguen las seis batas y cinco cascos. Revisar si existe otra toma oficial posterior en la que se vean los seis cascos, gafetes y lentes. Si la condición de Star no se distingue en la toma grupal, acompañarla de una foto auténtica de detalle que muestre cómo quedó.
+- Confirmar internamente el permiso de publicación de las fotos y proteger los datos que puedan leerse en los gafetes.
+8. Documentar cómo se fabricó Star
+- En Diseño y manufactura, agregar una foto o captura auténtica durante la impresión 3D. Las imágenes de las piezas terminadas ya están publicadas.
+- Añadir las fotos disponibles de pasos intermedios del ensamble, con pies que indiquen qué muestra cada imagen. La página ya tiene un conjunto parcial y el prototipo ensamblado.
+- Si no conservan una foto de algún paso, indicar qué parte del proceso quedó sin registro fotográfico.
+Revisión final de la página
+9. Corregir y probar la versión móvil
+- Cambiar viexwport por viewport en el HTML.
+- Abrir la página publicada en un teléfono y probar el menú, las cuatro pestañas de vuelo, las gráficas ampliadas, ambos videos de lanzamiento, el video del paracaídas y el botón al PDF cuando se publique.
+- Confirmar que la página, el reporte y los videos abran sin iniciar sesión y que las gráficas se puedan leer.
+10. Quitar avisos y textos repetidos
+- Física del vuelo: retirar la frase que pide agregar F(t), a(t), v(t) y s(t). Las cuatro gráficas ya cargan. Usar ese espacio para la nota sobre las fases del vuelo real.
+- Campaña: dejar una sola vez el pie de la foto posterior a la recuperación.
+- Documentación: eliminar del aviso de pendientes la galería, los créditos y los dos enlaces oficiales, porque ya están publicados. Retirar el aviso completo cuando se incorporen el resumen y el PDF.
+- Identidad y Tripulación: acreditar el emblema con la autoría confirmada por el equipo, completar los créditos de recursos externos cuando corresponda y revisar la escritura de los nombres con sus titulares.
+Orden de trabajo recomendado: primero corrige la atribución de los 43 m, agrega el resumen y PDF del IMRaD y repara el video del paracaídas. Después completa Flow Simulation, las fases observadas y la evidencia fotográfica. Deja la prueba en teléfono y la limpieza de textos para el cierre.
+Ha trabajado durante 3min 25s
+Preparé el index-cierre.txt y el star-despegue-lento1.mp4. Todavía falta subirlos a GitHub.
+1. Sube el video como star-despegue-lento1.mp4, en la misma carpeta que index.html.
+2. Abre el archivo de texto, copia todo el contenido y pégalo en el editor de index.html. Guarda con Commit changes….
+Qué quedó corregido en el código
+- Física del vuelo. La nota ahora distingue lo que se observó —el despegue, parte del descenso y la recuperación documentada— de lo que quedó sin confirmar: MaxQ, el instante exacto del apogeo y la separación.
+- Resultados. Los 43 m se atribuyen al profesor. La alineación y la sujeción de la guía se presentan como hipótesis del desvío, sin atribuirles la diferencia entre las predicciones y el valor reportado.
+- Campaña. El pie del video normal aclara que el contacto con el suelo no se distingue. El recorte de cámara lenta dura 3.3 segundos y muestra el despegue y el ascenso inicial. Se conserva un solo pie en la foto posterior.
+- Experimentación y cierre. Corregí la ruta del video del paracaídas para que use el MP4 que ya está en GitHub. Verifiqué que la imagen de Flow Simulation y las cuatro gráficas de RPL cargan públicamente. También corregí viewport y dejé el aviso de Documentación limitado al resumen y al PDF del IMRaD.
+Lo que necesito de tu equipo
+- Misiones: confírmame si GAMMA-501-05 fue la única participación. Si hubo otras, mándame sus nombres y la evidencia de cada una.
+- Fotos de campaña: en el original de la foto previa se ven las seis batas y los seis cascos. Aun así, no pude confirmar los gafetes y lentes de las seis personas, y las manos tapan parte de Star. En la posterior se ven cinco cascos. Si tienen otra toma oficial, una foto del instante del despegue o una toma donde se distinga el aterrizaje, mándamela. Ya hay una foto de detalle del cuerpo de Star en la galería. Confírmame si fue tomada después del vuelo final para usarla como evidencia de recuperación.
+- Manufactura: mándame una foto durante la impresión 3D y las fotos de pasos intermedios del ensamble, si las tienen. Dime qué se estaba haciendo en cada una. Si alguna etapa quedó sin registro, dime cuál.
+- Documentación y créditos: falta el PDF aprobado del IMRaD sin datos personales. También necesito que el equipo confirme la autoría del emblema, los créditos de recursos externos que correspondan, la escritura de los nombres y el permiso de publicación de las fotos. Si algún gafete deja leer datos personales, usa una copia con esos datos cubiertos.
+La prueba final en teléfono sigue pendiente de publicación. Una vez que GitHub Pages muestre esta versión, abre el sitio sin iniciar sesión y prueba el menú, las cuatro pestañas, la ampliación de las gráficas y los tres videos. El botón al PDF se podrá probar cuando se incorpore el reporte.
+index-cierre.txtDocumento
+las fotos de campaña si aparecen los gafetes solo que no se alcanzan a distinguir, y las fotos de la impresion no las tengo,
+Ha trabajado durante 10s
+Fotos de campaña. El equipo confirma que los gafetes estaban presentes, aunque en las fotos publicadas no se distinguen con claridad. Puedes conservar las fotos como evidencia del antes y el después. Sigue sin verse un sexto casco en la foto posterior.
+
+Impresión 3D. Actualicé el index-cierre.txt para dejar constancia de que el equipo no conserva fotos de esa etapa. Si ya pegaste el código anterior, cambia solo este párrafo en Diseño y manufactura:
+<p class="pendiente">La galería documenta el diseño en RPL, las piezas impresas, un ensamble parcial y el prototipo ensamblado. El equipo no conserva fotografías tomadas durante la impresión 3D.</p>
+index-cierre.txtDocumento
+y si te refieres si hicimos otras pruebas si si las hicimos fueron 2
+Sí, podemos agregar esas dos pruebas. Para ponerlas en la sección correcta, dime qué probaron en cada una y qué observaron. Si tienes una foto, un video o una anotación de la bitácora de cada prueba, mándamela.
+
+Si fueron dos lanzamientos, van en Campaña de lanzamiento. Si fueron pruebas de componentes, como del motor o del paracaídas, van en Experimentación y simulación. Por ahora, GAMMA-501-05 es la única ventana de lanzamiento que tenemos identificada.
+entrega-original.zipArchivoentrega-original (1).zipArchivo
+te mandare la vitacora
+Ha trabajado durante 15s
+Las dos bitácoras confirman que fueron dos lanzamientos de prueba, en las ventanas ALFA-2 y BETA-2. Con GAMMA-501-05, ya tienes tres participaciones documentadas para la sección Campaña de lanzamiento.
+
+En index.html, busca Ventana GAMMA. Pega este bloque justo debajo del </p> de esa línea, antes de la primera foto:
+<h4>Lanzamientos de TEC NOVA</h4>
+<ul>
+  <li><strong>ALFA-2 · 11 de noviembre de 2026.</strong>
+    El prototipo despegó con una desviación lateral. El paracaídas no se desplegó
+    y el equipo recuperó el prototipo completo.</li>
+  <li><strong>BETA-2 · 27 de noviembre de 2026.</strong>
+    El prototipo despegó con una trayectoria principalmente vertical. El paracaídas
+    se desplegó parcialmente y presentó quemaduras leves. El equipo recuperó
+    el prototipo completo.</li>
+  <li><strong>GAMMA-501-05 · Lanzamiento final.</strong>
+    Star se desvió hacia la derecha al despegar, el paracaídas se desplegó
+    y el equipo recuperó el prototipo entero.</li>
+</ul>
+<p>Fuente de las pruebas ALFA-2 y BETA-2: bitácoras de lanzamiento del equipo.</p>
+Las bitácoras indican que en ALFA-2 y BETA-2 no se usó sensor, así que dejé esas dos pruebas sin cifras de altura. Los documentos completos requieren revisión del profesor antes de publicarse.
+ahora dame el codigo completo
+Ha trabajado durante 43s
+Aquí tienes el index-completo-tec-nova.txt. Ya incluye los lanzamientos ALFA-2, BETA-2 y GAMMA-501-05, junto con las correcciones de Resultados, las fases del vuelo y la versión móvil.
+1. Abre el archivo de texto y copia todo con ⌘ + A y ⌘ + C.
+2. En GitHub, abre index.html en modo edición, selecciona todo el código y pega el nuevo.
+3. Sube también el star-despegue-lento1.mp4 a la misma carpeta, con el nombre exacto star-despegue-lento1.mp4. Guarda con Commit changes….
+El código ya apunta al archivo del paracaídas que comprobé que está publicado. El video recortado de cámara lenta queda pendiente de subir.
+index-completo-tec-nova.txtDocumento
+corigue esto en un nuevo texto
+Ha trabajado durante 42s
+Te dejo un texto nuevo para cada apartado. El de la prueba del paracaídas ya se puede usar. Los otros dos dependen de lo que confirme tu equipo.
+
+1. Identidad visual · Créditos
+El kit identifica el emblema con TEC NOVA, pero no indica quién lo diseñó. Si el equipo confirma que fue un trabajo colectivo, agrega:
+El emblema y la identidad visual de TEC NOVA fueron diseñados por el equipo.
+
+Si lo diseñó una persona, acredita su nombre tal como ella quiera que aparezca.
+
+2. Tripulación · Fotografías
+Si las seis personas confirman su permiso, agrega al final de la sección:
+Los retratos individuales se publican con la autorización de las personas que aparecen en ellos.
+
+3. Ruta de ingeniería · Etapa 2
+Reemplaza el párrafo actual por este:
+En el lanzamiento de prueba BETA-2, el equipo registró que el paracaídas se desplegó parcialmente y presentó quemaduras leves. A partir de esa observación, propuso revisar la colocación del papel protector y la distribución de la masa para el siguiente intento. La bitácora registra estas mejoras como propuestas.
+
+Para que también se vea el video: comprobé que la página volvió a enlazar el .mov. Sube star-prueba-paracaidas.mp4 junto a index.html y cambia la línea del reproductor por:
+<source src="./star-prueba-paracaidas.mp4" type="video/mp4">
+dame el codigo completo con lo que agregaste
+Lo has detenido después de 27s
+Voy a integrar el texto de BETA-2 y la corrección del video en el index.html completo. Revisaré también qué cambios ya están guardados para conservarlos.
+Comparando textos y vídeos del proyecto TEC Nova
+.
+Ha trabajado durante 20s
+Aquí tienes el index-tec-nova-etapa-2.txt. Incluye la observación de BETA-2 y distingue las mejoras que el equipo propuso de las que realmente realizó.
+
+Copia todo el texto, reemplaza el contenido de index.html y guarda con Commit changes…. Para que funcionen los reproductores, sube estos dos archivos a la misma carpeta de index.html. Comprobé que todavía no están publicados con estos nombres:
+- star-prueba-paracaidas.mp4
+- star-despegue-lento1.mp4
+Quedan por confirmar con tu equipo la autoría del emblema y los permisos de los seis retratos.
+index-tec-nova-etapa-2.txtDocumento
+agregaste tmn lo del logo y tripulacion?
+El código conserva el logo y los seis perfiles de Tripulación. Dejé pendientes el crédito de autoría del logo y la nota de autorización de los retratos porque esos datos todavía faltan por confirmar.
+
+Dime quién diseñó el logo —una persona o todo el equipo— y si las seis personas autorizaron publicar sus fotos. Con eso agrego los dos textos al código completo.
+ponle que natalia y que si autorizan
+Ha trabajado durante 21s
+Ya agregué las dos notas al index-tec-nova-creditos.txt:
+- Documentación: «Natalia diseñó el emblema de TEC NOVA».
+- Tripulación: «Los seis integrantes autorizaron la publicación de sus retratos en esta página».
+Copia todo el contenido del archivo, pégalo en index.html y guarda con Commit changes….
+index-tec-nova-creditos.txtDocumento
+que necesito hacer?
+Impresión 3D. Como ya me dijiste que no tienen fotos tomadas durante la impresión, deja la aclaración que ya está en la página. Las fotos de las piezas impresas sí sirven como evidencia del resultado. Este punto queda parcial con la evidencia disponible.
+
+Ensamble. Este es el único punto de los dos que todavía puedes completar si alguien del equipo tiene una foto tomada entre el ensamble parcial y el prototipo ya armado. Busca, por ejemplo, una toma de la colocación de las aletas o de la unión de las piezas al cuerpo. Si la encuentras, mándamela y te doy el pie de foto y el código para colocarla.
+
+Si solo tienen las dos fotos que ya están publicadas, conserva ambas y agrega esta frase debajo:
+El registro fotográfico muestra un ensamble parcial y el prototipo ensamblado antes del acabado final. El equipo no conserva fotografías de los demás pasos del montaje.
+
+no tengo mas fotos
+Entonces deja las fotos que ya tienes. En Diseño y manufactura, busca La galería documenta el diseño en RPL y reemplaza ese párrafo por este:
+<p class="pendiente">La galería muestra las piezas impresas, un ensamble parcial y el prototipo ensamblado antes del acabado final. El equipo no conserva fotografías tomadas durante la impresión 3D ni de otros pasos intermedios del ensamble.</p>
+Con eso queda claro qué evidencia sí tienen. En la auditoría, ambos puntos quedan parciales.
+agregalo y dame le codigo completo
+Ha trabajado durante 12s
+Listo. Aquí tienes el index-tec-nova-manufactura.txt.
+
+En Diseño y manufactura ya se aclara que el equipo no conserva fotos tomadas durante la impresión 3D ni de otros pasos intermedios del ensamble. También quedan incluidos el crédito del emblema a Natalia, la autorización de los seis retratos y los registros de ALFA-2, BETA-2 y GAMMA.
+
+Copia todo el contenido del archivo, pégalo en index.html y guarda con Commit changes….
+index-tec-nova-manufactura.txtDocumento
+Ese punto ya está marcado como CUMPLE, así que puedes dejarlo como está. La nota distingue el despegue, parte del descenso y la recuperación de los eventos que quedaron sin confirmar: MaxQ, el instante exacto del apogeo y la separación.
+
+Solo actualiza la nota si consiguen evidencia adicional de alguno de esos eventos.
+Ha trabajado durante 28s
+El texto de BETA-2 ya está publicado. Explica que el paracaídas se desplegó parcialmente, presentó quemaduras leves y que el equipo propuso revisar la colocación del papel protector y la distribución de la masa.
+
+Solo falta subir el video. El código ya apunta a star-prueba-paracaidas.mp4, pero GitHub Pages devuelve 404 para ese archivo.
+
+Descarga star-prueba-paracaidas.mp4, súbelo a la misma carpeta que index.html, con ese nombre exacto y sin (1), y pulsa Commit changes…. El src ya está correcto.
+listo con eso?
+Ha trabajado durante 46s
+Casi. El video sí está en el repositorio, pero se subió como star-prueba-paracaidas .mp4, con un espacio antes del punto. El código busca star-prueba-paracaidas.mp4, sin ese espacio.
+
+Quita el espacio del nombre en tu computadora y vuelve a subir el archivo junto a index.html. Luego pulsa Commit changes…. El código ya está correcto.
+Ha trabajado durante 40s
+De esa lista, hay dos cosas que puedes corregir ya en Campaña de lanzamiento:
+
+1. Vincular las fotos de ALFA-2 y BETA-2. Las bitácoras sí traen fotos y esas mismas tomas ya están en tu galería. Debajo de «Fuente de las pruebas ALFA-2 y BETA-2», agrega:
+<p>
+  <strong>ALFA-2:</strong>
+  <a href="./IMG_7447%203.webp">Prototipo en el campo</a> ·
+  <a href="./IMG_7453%203.webp">Detalle del paracaídas</a>
+</p>
+<p>
+  <strong>BETA-2:</strong>
+  <a href="./IMG_7853.webp">Foto del equipo en el campo con el paracaídas</a>
+</p>
+2. Subir el video en cámara lenta. El código ya apunta a star-despegue-lento1.mp4, pero ese archivo todavía da 404. Sube el star-despegue-lento1.mp4 a la misma carpeta que index.html, con ese nombre exacto. El código del reproductor ya está bien.
+
+Lo que sigue sin poder comprobarse en las fotos: los lentes y gafetes de los seis integrantes, y que Star se vea completo en la foto previa. Para el estado del cohete después del vuelo, ya tienes IMG_7972 3.webp, que muestra el cuerpo y las aletas de cerca. Si me confirmas que esa foto se tomó después de la recuperación de GAMMA, podemos enlazarla como evidencia del estado de Star.
+la que se tomo despues fue estas
+Ha trabajado durante 24s
+Sí, estas fotos sirven para documentar cómo quedó Star después de la recuperación de GAMMA. Las dos primeras ya están en GitHub. Para incluir la tercera, sube IMG_7975.webp junto a index.html.
+
+En Campaña de lanzamiento, pega este bloque después del </figure> de la foto grupal posterior y antes de «Resultado de la misión»:
+<h4>Estado de Star después de la recuperación</h4>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px;">
+  <figure class="marco" style="margin: 0;">
+    <img src="./IMG_7972%203.webp"
+         alt="Cuerpo y aletas de Star después de la recuperación"
+         loading="lazy" style="display: block; width: 100%; height: auto;">
+    <figcaption>Cuerpo y aletas de Star después del vuelo.</figcaption>
+  </figure>
+
+  <figure class="marco" style="margin: 0;">
+    <img src="./IMG_7974%203.webp"
+         alt="Vista del interior del cuerpo de Star durante la revisión posterior"
+         loading="lazy" style="display: block; width: 100%; height: auto;">
+    <figcaption>Vista del interior del cuerpo de Star durante la revisión posterior.</figcaption>
+  </figure>
+
+  <figure class="marco" style="margin: 0;">
+    <img src="./IMG_7975.webp"
+         alt="Ojiva de Star con el emblema de TEC NOVA, junto al cuerpo del cohete"
+         loading="lazy" style="display: block; width: 100%; height: auto;">
+    <figcaption>Detalle de la ojiva de Star después de la recuperación.</figcaption>
+  </figure>
+</div>
+cuales son los nombres de las imagenes?
+En GitHub, usa estos nombres:
+- IMG_7972 3.webp — cuerpo y aletas de Star. Ya está subida.
+- IMG_7974 3.webp — interior del cuerpo de Star. Ya está subida.
+- IMG_7975.webp — detalle de la ojiva. Esta es la que falta subir.
+Las copias de las dos primeras que me mandaste traen (1) en el nombre, pero el código usa las versiones que ya están en GitHub.
+en ves de webp son HIEC
+Ha trabajado durante 10s
+Si tus originales en la Mac son HEIC, usa la copia WebP que ya me mandaste y que verifiqué: IMG_7975.webp.
+
+Sube solo esa foto a la misma carpeta que index.html. Las otras dos ya están en GitHub y el código usa sus versiones WebP. Así puedes pegar el bloque tal como está.
+IMG_7975.webpImagen
+las otras tmb dameloas en wepb
+Ha trabajado durante 21s
+Aquí están star-fotos-recuperacion.zip. Haz doble clic en el ZIP para extraerlas:
+- IMG_7972 3.webp — cuerpo y aletas de Star.
+- IMG_7974 3.webp — interior del cuerpo de Star.
+Ya tienen los nombres exactos que usa tu código.
+dame el codigo completo agregale lo de vincular las otos de alfa y beta y lo de las fotos de recuperacion
+Ha trabajado durante 44s
+Aquí tienes el index-tec-nova-fotos-campana.txt. En Campaña de lanzamiento agregué los enlaces a las fotos de ALFA-2 y BETA-2 y las tres fotos del estado de Star después de la recuperación, cada una con su pie.
+
+Verifiqué que las seis imágenes ya están publicadas en GitHub Pages. Solo copia todo el contenido del archivo, pégalo en index.html y guarda con Commit changes….
+index-tec-nova-fotos-campana.txtDocumento
+ayudame a que los videos funcionen por favor
+Ha trabajado durante 1min 6s
+Revisé los cuatro videos. La prueba estática y el lanzamiento a velocidad normal ya cargan. Los otros dos tienen problemas con el nombre del archivo:
+- Paracaídas: GitHub tiene star-prueba-paracaidas .mp4, con un espacio antes del punto. Ya corregí el código para que use ese archivo.
+- Cámara lenta: falta subir star-despegue-lento1.mp4. Es el recorte de 3.3 segundos del despegue y el ascenso inicial.
+Para arreglarlos: sube ese video a la misma carpeta que index.html, con el nombre exacto. Luego copia y pega el index-tec-nova-videos.txt en index.html y guarda con Commit changes…. Solo necesitas subir un video.
+index-tec-nova-videos.txtDocumento
+okay ahora ocupo enviar esat foto con este formato 
+AD26_F1025B_Grupo501_Equipo05_Foto_Antes.jpg
+Ha trabajado durante 41s
+La foto ya está en formato JPG, con sus dimensiones originales y el nombre exacto que te piden. Está lista para enviar.
+AD26_F1025B_Grupo501_Equipo05_Foto_Antes.jpgImagen
+AD26_F1025B_Grupo501_Equipo05_Foto_Despues.jpg
+Ha trabajado durante 18s
+La foto de después ya está en JPG, con sus dimensiones originales y lista para enviar.
+AD26_F1025B_Grupo501_Equipo05_Foto_Despues.jpgImagen
+y me piden la pagina asi:
+Ha trabajado durante 22s
+Sube a Canvas este archivo .txt. Contiene solo el enlace público de la página en GitHub Pages y verifiqué que abre sin iniciar sesión.
+AD26_F1025B_Grupo501_Equipo05_LandingPage.txtDocumento
+si lo entrego en canvas podre seguir editando la apgina web?
+Ha trabajado durante 5s
+Sí, puedes entregar el .txt en Canvas y seguir editando la página en GitHub. El archivo contiene el enlace a la página publicada. Cada vez que GitHub Pages publique tus cambios, el profesor verá la versión actualizada al abrir ese mismo enlace. La publicación puede tardar hasta 10 minutos. GitHub Docs
+
+Si la URL sigue siendo la misma, no necesitas volver a subir el .txt. Si vas a cambiar algo después de las 18:00, confirma con tu profesor si esos cambios cuentan para la evaluación.
+okay gracias
+¡De nada! Mucho éxito con la entrega.
+como se puede imprimir por los dos lados?
+Ha trabajado durante 5s
+En tu Mac, abre el documento y presiona ⌘ + P. Selecciona tu impresora, busca Doble cara y elige Activado. Si aparece la opción Borde largo, elígela para que las páginas verticales se volteen como un libro. Luego haz clic en Imprimir. Soporte técnico de Apple (MX)
+
+Si no aparece «Doble cara», puedes hacerlo manualmente. En Administración del papel, imprime primero las páginas impares, vuelve a colocar las hojas en la bandeja e imprime las pares. Prueba primero con las páginas 1 y 2 para saber cómo orientar la hoja en tu impresora. Soporte técnico de Apple (MX)
+AD26_F1025B_Grupo501_Equipo05_IMRaD.pdfPDF
+aqui esta el pdf que faltaba, para hacer lo ultimo que faltba del codigo
+Ha trabajado durante 54s
+Ya agregué en Documentación el resumen del reporte IMRaD y el botón para abrir el PDF. Quité el aviso de pendiente y verifiqué que el botón apunta al PDF que enviaste.
+1. Reemplaza el archivo del repositorio con este index.html.
+2. Sube el AD26_F1025B_Grupo501_Equipo05_IMRaD.pdf a la misma carpeta que index.html, con ese nombre exacto.
+3. Confirma los cambios en GitHub. Cuando se publiquen, abre Documentación → Abrir reporte IMRaD (PDF) en la página pública.
+Los dos archivos están listos para subir. El enlace que ya entregaste en Canvas seguirá siendo el mismo.
+index.htmlHTMLAD26_F1025B_Grupo501_Equipo05_IMRaD.pdfPDF
+dame el codigo
+En index.html, busca la línea que empieza con <p class="pendiente">El resumen y el PDF autorizado y reemplaza esa línea completa por este código:
+<article class="tarjeta bloque">
+  <h3>Resumen del reporte IMRaD</h3>
+
+  <p><strong>Objetivo.</strong> Diseñar, construir y modelar el vuelo de Star para superar los 50 m de apogeo y lograr un descenso controlado con paracaídas.</p>
+
+  <p><strong>Método.</strong> El equipo simuló el vuelo con MATLAB y Rocket Physics Lab (RPL), realizó una prueba estática y una prueba del paracaídas, y comparó las predicciones con el apogeo reportado después del lanzamiento.</p>
+
+  <p><strong>Resultados.</strong> MATLAB predijo 44.8 m y RPL, 52.7 m. Respecto a los 43 m reportados por el profesor, las predicciones fueron 4.2 % y 22.6 % mayores, respectivamente. Durante el vuelo se observó un desvío lateral al despegar y el equipo recuperó el prototipo tras el descenso con paracaídas.</p>
+
+  <p><strong>Conclusión.</strong> Star quedó por debajo de la meta de altura y logró recuperarse con el paracaídas. La predicción de MATLAB fue la más cercana al valor reportado. El equipo identificó el guiado del despegue como un aspecto a revisar en futuras pruebas.</p>
+
+  <p>
+    <a class="boton"
+       href="./AD26_F1025B_Grupo501_Equipo05_IMRaD.pdf"
+       target="_blank"
+       rel="noopener">
+      Abrir reporte IMRaD (PDF)
+    </a>
+  </p>
+</article>
+Para que funcione el botón, sube AD26_F1025B_Grupo501_Equipo05_IMRaD.pdf a la misma carpeta que index.html en GitHub.
+index.htmlHTML
+dame el codigo literar para copiar y pegar
+<article class="tarjeta bloque">
+  <h3>Resumen del reporte IMRaD</h3>
+
+  <p><strong>Objetivo.</strong> Diseñar, construir y modelar el vuelo de Star para superar los 50 m de apogeo y lograr un descenso controlado con paracaídas.</p>
+
+  <p><strong>Método.</strong> El equipo simuló el vuelo con MATLAB y Rocket Physics Lab (RPL), realizó una prueba estática y una prueba del paracaídas, y comparó las predicciones con el apogeo reportado después del lanzamiento.</p>
+
+  <p><strong>Resultados.</strong> MATLAB predijo 44.8 m y RPL, 52.7 m. Respecto a los 43 m reportados por el profesor, las predicciones fueron 4.2 % y 22.6 % mayores, respectivamente. Durante el vuelo se observó un desvío lateral al despegar y el equipo recuperó el prototipo tras el descenso con paracaídas.</p>
+
+  <p><strong>Conclusión.</strong> Star quedó por debajo de la meta de altura y logró recuperarse con el paracaídas. La predicción de MATLAB fue la más cercana al valor reportado. El equipo identificó el guiado del despegue como un aspecto a revisar en futuras pruebas.</p>
+
+  <p>
+    <a class="boton" href="./AD26_F1025B_Grupo501_Equipo05_IMRaD.pdf" target="_blank" rel="noopener">
+      Abrir reporte IMRaD (PDF)
+    </a>
+  </p>
+</article>
+pero complero agregandole ese
+Ha trabajado durante 22s
+Aquí tienes todo el código de index.html, con el resumen y el botón del PDF ya integrados.
+
+Abre el .txt, copia todo y reemplaza el contenido de index.html en GitHub. Sube también el AD26_F1025B_Grupo501_Equipo05_IMRaD.pdf a la misma carpeta para que funcione el botón.
+index-completo-para-copiar.txtDocumentoAD26_F1025B_Grupo501_Equipo05_IMRaD.pdfPDF
+por que aparece texto arriba de la pag y ultimo
+Ha trabajado durante 33s
+Revisé la página publicada. Al pegar el código en GitHub, también se pegó contenido de la interfaz de ChatGPT después de </body>. El navegador está mostrando parte de ese contenido como texto.
+
+Descarga el index-limpio.txt. Abre el archivo descargado y copia todo. Luego, en el editor de GitHub, reemplaza todo el contenido de index.html y pulsa Commit changes.
+
+El archivo limpio empieza con <!doctype html>, termina con </html> e incluye el resumen y el botón del PDF.
+index-limpio.txtDocumento
+      index limpio
+ Salir de la vista completa
 <!doctype html>
 <html lang="es">
 <head>
@@ -2571,18 +3048,7 @@ body > .barra {
     })();
   </script>
 </body>
-
-
-
-
-
-
-
-
-
-
-
-
+</html>
 
     To pick up a draggable item, press the space bar.
     While dragging, use the arrow keys to move the item.
